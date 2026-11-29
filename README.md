@@ -22,7 +22,7 @@
 | できる：マークアップ・スタイル | <img src="./assets/skills/html.svg" alt="HTML" width="32" height="32" /> <img src="./assets/skills/css.svg" alt="CSS" width="32" height="32" /><br />HTML / CSS |
 | できる：フレームワーク・ライブラリ | <img src="./assets/skills/react.svg" alt="React" width="32" height="32" /><br />React |
 | できる：データベース・バックエンド | <img src="./assets/skills/mysql.svg" alt="MySQL" width="32" height="32" /> <img src="./assets/skills/firebase.svg" alt="Firebase" width="32" height="32" /><br />MySQL / Firebase |
-| 学習中：言語 | <img src="./assets/skills/go.svg" alt="Go" width="32" height="32" /> <img src="./assets/skills/cs.svg" alt="C#" width="32" height="32" /><br />Go / C# |
+| 学習中：言語 | <img src="./assets/skills/go.svg" alt="Go" width="32" height="32" /> <img src="./assets/skills/cs.svg" alt="C#" width="32" height="32" /> <img src="./assets/skills/swift.svg" alt="Swift" width="32" height="32" /><br />Go / C# / Swift |
 | 学習中：フレームワーク・ライブラリ | <img src="./assets/skills/nextjs.svg" alt="Next.js" width="32" height="32" /> <img src="./assets/skills/threejs.svg" alt="Three.js" width="32" height="32" /><br />Next.js / Three.js |
 | 学習中：クラウド・ハードウェア | <img src="./assets/skills/aws.svg" alt="AWS" width="32" height="32" /> <img src="./assets/skills/raspberrypi.svg" alt="Raspberry Pi" width="32" height="32" /><br />AWS / Raspberry Pi |
 | 興味のある分野・技術 | <img src="./assets/skills/ros.svg" alt="ROS" width="32" height="32" /><br />AIシステム / 自動運転 / ROS（ロボット向けソフトウェア） |
